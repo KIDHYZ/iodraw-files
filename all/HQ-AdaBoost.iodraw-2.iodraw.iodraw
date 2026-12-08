@@ -88,6 +88,9 @@
         <mxCell id="6PunAz25X_s8kHmKFdlB-13" value="&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;HQ-AdaBoost model refitting&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;(Full outer training set)&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=default;fillColor=#dae7f7;gradientColor=none;gradientDirection=east;shadow=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="300" y="400" width="360" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="6PunAz25X_s8kHmKFdlB-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.51;entryY=0.82;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="UEyHoXa_2w6cAu-TjjhC-42" target="UEyHoXa_2w6cAu-TjjhC-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
