@@ -28,6 +28,11 @@
         <mxCell id="UEyHoXa_2w6cAu-TjjhC-5" value="&lt;div&gt;&lt;b style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial; font-size: 18px;&quot;&gt;Grouping by original experimental source&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;(&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;&lt;b style=&quot;background-color: initial; font-family: &amp;quot;Times New Roman&amp;quot;; font-size: 18px;&quot;&gt;Outer 5-fold GroupKFold&lt;/b&gt;&lt;b style=&quot;font-size: 18px; font-family: &amp;quot;Times New Roman&amp;quot;; background-color: initial;&quot;&gt;)&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#d0e3f5;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="410" y="-60" width="340" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="6PunAz25X_s8kHmKFdlB-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="UEyHoXa_2w6cAu-TjjhC-7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="820" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="UEyHoXa_2w6cAu-TjjhC-7" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Outer &lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;test&lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt; &lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;folds&lt;/span&gt;&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#dddcf6;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="680" y="40" width="160" height="50" as="geometry" />
         </mxCell>
@@ -49,7 +54,7 @@
           <mxGeometry x="440" y="450" width="280" height="40" as="geometry" />
         </mxCell>
         <mxCell id="UEyHoXa_2w6cAu-TjjhC-23" value="&lt;font size=&quot;1&quot; face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Trained HQ-AdaBoost&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=宋体;fontSize=10.5;fontColor=default;fillColor=#dae8fc;gradientColor=#CCFFFF;gradientDirection=east;shadow=1;strokeWidth=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
-          <mxGeometry x="440" y="540" width="280" height="40" as="geometry" />
+          <mxGeometry x="440" y="510" width="280" height="40" as="geometry" />
         </mxCell>
         <mxCell id="6PunAz25X_s8kHmKFdlB-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="6PunAz25X_s8kHmKFdlB-13" target="UEyHoXa_2w6cAu-TjjhC-22">
           <mxGeometry relative="1" as="geometry" />
