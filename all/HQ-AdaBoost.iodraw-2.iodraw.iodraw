@@ -104,7 +104,7 @@
           <mxGeometry x="38" y="170" width="304" height="30" as="geometry" />
         </mxCell>
         <mxCell id="6PunAz25X_s8kHmKFdlB-10" value="&lt;font face=&quot;Times New Roman&quot;&gt;Optimal feature subset ＆ hyperparameters&amp;nbsp;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=default;fillColor=#feeea6;gradientColor=none;gradientDirection=east;shadow=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="6PunAz25X_s8kHmKFdlB-19">
-          <mxGeometry x="38" y="210" width="304" height="30" as="geometry" />
+          <mxGeometry x="30" y="210" width="320" height="30" as="geometry" />
         </mxCell>
         <mxCell id="6PunAz25X_s8kHmKFdlB-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="UEyHoXa_2w6cAu-TjjhC-41" target="6PunAz25X_s8kHmKFdlB-13">
           <mxGeometry relative="1" as="geometry" />
