@@ -139,6 +139,9 @@
         <mxCell id="yKoJDX7cWvu5GBBiKxAw-7" value="&lt;font face=&quot;Times New Roman&quot;&gt;Inner 4-fold GroupKFold&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=18;fontColor=default;fillColor=#FCE4D6;gradientColor=none;gradientDirection=east;shadow=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="160" width="132" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="yKoJDX7cWvu5GBBiKxAw-13" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Final HQ-AdaBoost model&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=宋体;fontSize=12;fontColor=default;fillColor=#E2F0D9;gradientColor=none;gradientDirection=east;shadow=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="710" width="320" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
