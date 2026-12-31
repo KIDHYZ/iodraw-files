@@ -41,7 +41,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="UEyHoXa_2w6cAu-TjjhC-7" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Outer &lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;test&lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt; set&lt;/span&gt;&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#E4DFEC;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
+        <mxCell id="UEyHoXa_2w6cAu-TjjhC-7" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Outer &lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;test&lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt; set&lt;/span&gt;&lt;/font&gt;" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;rounded=0;strokeColor=#595959;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#E4DFEC;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="660" y="40" width="160" height="50" as="geometry" />
         </mxCell>
         <mxCell id="6PunAz25X_s8kHmKFdlB-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.51;exitY=0.847;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="UEyHoXa_2w6cAu-TjjhC-8" target="UEyHoXa_2w6cAu-TjjhC-42" edge="1">
@@ -93,7 +93,7 @@
         <mxCell id="6PunAz25X_s8kHmKFdlB-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="UEyHoXa_2w6cAu-TjjhC-41" target="UEyHoXa_2w6cAu-TjjhC-42" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="UEyHoXa_2w6cAu-TjjhC-41" value="" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;gradientDirection=east;fillColor=#F5F7FA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;strokeColor=#000000;dashed=1;dashPattern=8 8;" parent="1" vertex="1">
+        <mxCell id="UEyHoXa_2w6cAu-TjjhC-41" value="" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;gradientDirection=east;fillColor=#F5F7FA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;strokeColor=#595959;dashed=1;dashPattern=8 8;" parent="1" vertex="1">
           <mxGeometry x="290" y="110" width="380" height="270" as="geometry" />
         </mxCell>
         <mxCell id="UEyHoXa_2w6cAu-TjjhC-42" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Model development within the outer training set&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#D6DFE8;gradientColor=none;gradientDirection=east;strokeWidth=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
