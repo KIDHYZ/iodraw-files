@@ -76,16 +76,6 @@
         <mxCell id="6PunAz25X_s8kHmKFdlB-24" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Final HQ-AdaBoost model&lt;/b&gt;&lt;/span&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=宋体;fontSize=12;fontColor=default;fillColor=#e3f0d8;gradientColor=none;gradientDirection=east;shadow=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" parent="1" vertex="1">
           <mxGeometry x="420" y="650" width="320" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="yKoJDX7cWvu5GBBiKxAw-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="yKoJDX7cWvu5GBBiKxAw-3" target="UEyHoXa_2w6cAu-TjjhC-8">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="740" />
-              <mxPoint x="740" y="20" />
-              <mxPoint x="450" y="20" />
-              <mxPoint x="450" y="40" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="yKoJDX7cWvu5GBBiKxAw-3" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Source-grouped nested cross-validation&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Outer 5-fold GroupKFold&lt;/span&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#fce4d6;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
           <mxGeometry x="600" y="-60" width="220" height="60" as="geometry" />
         </mxCell>
