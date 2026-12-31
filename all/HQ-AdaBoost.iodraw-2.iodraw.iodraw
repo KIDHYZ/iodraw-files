@@ -107,7 +107,7 @@
           <mxGeometry x="420" y="630" width="320" height="40" as="geometry" />
         </mxCell>
         <mxCell id="yKoJDX7cWvu5GBBiKxAw-3" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;b style=&quot;font-size: 18px;&quot;&gt;Source-grouped nested cross-validation&lt;/b&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;Outer 5-fold GroupKFold&lt;/b&gt;&lt;/span&gt;&lt;b style=&quot;font-size: 18px;&quot;&gt;&amp;nbsp;&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=#d0e3f5;gradientColor=none;gradientDirection=east;shadow=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" vertex="1" parent="1">
-          <mxGeometry x="622.5" y="-60" width="235" height="60" as="geometry" />
+          <mxGeometry x="622.5" y="-60" width="247.5" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
