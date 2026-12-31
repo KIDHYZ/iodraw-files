@@ -25,7 +25,7 @@
         <mxCell id="yKoJDX7cWvu5GBBiKxAw-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="UEyHoXa_2w6cAu-TjjhC-5" target="UEyHoXa_2w6cAu-TjjhC-7">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="480" y="20" />
+              <mxPoint x="450" y="20" />
               <mxPoint x="740" y="20" />
             </Array>
           </mxGeometry>
@@ -81,7 +81,8 @@
             <Array as="points">
               <mxPoint x="740" />
               <mxPoint x="740" y="20" />
-              <mxPoint x="480" y="20" />
+              <mxPoint x="450" y="20" />
+              <mxPoint x="450" y="40" />
             </Array>
           </mxGeometry>
         </mxCell>
